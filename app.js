@@ -9,7 +9,7 @@ const session_minutes_input = document.getElementById("session_minutes_input");
 student_name_button.addEventListener("click", function() {
     const name_input_value = student_name_input.value.trim();
     const date_input_value = session_date_input.value;
-    const minutes_input_value = session_minutes_input.value;
+    const minutes_input_value = session_minutes_input.valueAsNumber;
     if (name_input_value === "") {
         student_name_validation_msg.textContent = "Please enter a student name so they can be executed.";
         console.log("Students cannot be executed without identification");
