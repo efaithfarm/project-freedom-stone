@@ -13,7 +13,11 @@ student_name_button.addEventListener("click", function() {
     if (name_input_value === "") {
         student_name_validation_msg.textContent = "Please enter a student name so they can be executed.";
         console.log("Students cannot be executed without identification");
-    } else {
+    } else if (date_input_value === "") {
+        student_name_validation_msg.textContent = "All sessions occurring outside of calendar standards constitute MSC standards violations. Please try again."
+    } else if (minutes_input_value === NaN || minutes_input_value < 0) {
+        student_name_validation_msg.textContent = "The selected duration of your session violates physical time-space contiuum laws. Please try again."
+    }else {
         student_name_entries.push(name_input_value);
         const student_list_entry = document.createElement("li");
         student_list_entry.textContent = name_input_value;
