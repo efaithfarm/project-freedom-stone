@@ -16,7 +16,7 @@ student_name_button.addEventListener("click", function() {
     } else if (date_input_value === "") {
         student_name_validation_msg.textContent = "All sessions occurring outside of calendar standards constitute MSC standards violations. Please try again.";
         console.log("The session has to have happened at some point");
-    } else if (!minutes_input_value.isInteger()) {
+    } else if (!Number.isInteger(minutes_input_value)) {
         student_name_validation_msg.textContent = "The selected duration of your session violates physical time-space contiuum laws. Please try again.";
         console.log("How can we pay you if you don't give us a time, yo?");
     }else {
