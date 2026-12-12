@@ -21,8 +21,8 @@ student_name_button.addEventListener("click", function() {
         student_name_validation_msg.textContent = "";
         student_name_input.value = "";
         console.log(`Students executed: ${student_name_entries}`);
-        console.log(`${date_input_value}, (typeof date_input_value)`);
-        console.log(`${minutes_input_value}, (typeof minutes_input_value)`);
+        console.log(`${date_input_value}, ${typeof date_input_value}`);
+        console.log(`${minutes_input_value}, ${typeof minutes_input_value}`);
     };
 });
 
