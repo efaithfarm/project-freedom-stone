@@ -6,7 +6,7 @@ const student_list_entry = document.createElement("li");
 
 student_name_button.addEventListener("click", function() {
     student_name_entries.push(student_name_input.value);
-    student_list_entry.textContent(student_name_input.value);
+    student_list_entry.textContent = student_name_input.value;
     student_list.appendChild(student_list_entry);
     console.log(`Student name submissions in total: ${student_name_entries}`)
 });
