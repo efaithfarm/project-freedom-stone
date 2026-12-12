@@ -14,9 +14,11 @@ student_name_button.addEventListener("click", function() {
         student_name_validation_msg.textContent = "Please enter a student name so they can be executed.";
         console.log("Students cannot be executed without identification");
     } else if (date_input_value === "") {
-        student_name_validation_msg.textContent = "All sessions occurring outside of calendar standards constitute MSC standards violations. Please try again."
+        student_name_validation_msg.textContent = "All sessions occurring outside of calendar standards constitute MSC standards violations. Please try again.";
+        console.log("The session has to have happened at some point");
     } else if (minutes_input_value === NaN || minutes_input_value < 0) {
-        student_name_validation_msg.textContent = "The selected duration of your session violates physical time-space contiuum laws. Please try again."
+        student_name_validation_msg.textContent = "The selected duration of your session violates physical time-space contiuum laws. Please try again.";
+        console.log("How can we pay you if you don't give us a time, yo?");
     }else {
         student_name_entries.push(name_input_value);
         const student_list_entry = document.createElement("li");
